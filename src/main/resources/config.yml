@@ -1,0 +1,19 @@
+url: https://api.venice.ai/api/v1/chat/completions
+chave: SUA_CHAVE_AQUI
+modelo: venice-uncensored
+modelo-pesquisa: ''
+intervalo-segundos: 120
+max-comandos: 400
+passos-ato: 44
+busto-padrao: G
+comando-arma: 'qa give %item% %player%'
+bloqueados: [op, deop, stop, reload, restart, whitelist, ban, kick, save-all, tps]
+termos-nu:
+  - nude
+  - naked
+  - topless
+  - nsfw
+  - nude girl
+  - nude boy
+skins: {}
+skins-nu: {}
