@@ -1,6 +1,6 @@
-url: https://api.venice.ai/api/v1/chat/completions
-chave: SUA_CHAVE_AQUI
-modelo: venice-uncensored
+url: http://localhost:11434/v1/chat/completions
+chave: ollama
+modelo: qwen2.5-coder:7b
 modelo-pesquisa: ''
 intervalo-segundos: 120
 max-comandos: 400
