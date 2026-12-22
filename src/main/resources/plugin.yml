@@ -1,0 +1,10 @@
+name: IAMinigame
+version: '2.0'
+main: IAMinigame
+api-version: '1.21'
+authors: [Venice]
+softdepend: [QualityArmory, SkinsRestorer]
+commands:
+  ia:
+    description: Pede algo a IA
+    usage: /ia
